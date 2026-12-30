@@ -246,7 +246,7 @@ Componente `Empty`: ícono lucide en `EmptyMedia variant="icon"`, título, una l
 
 ### Trabajo sin conexión
 
-Todo con componentes existentes; sin colores propios. Los textos exactos y los estados están en `specs/001-pwa-offline-sync/contracts/ui.md`.
+Todo con componentes existentes; sin colores propios. Los textos exactos y los estados están en `docs/contratos/001-pwa-offline-sync/ui.md`.
 
 - **Indicador de conexión** (`components/offline/estado-conexion.jsx`): al final del encabezado de página (`ml-auto`), un `Button variant="ghost" size="sm"` con `WifiOff` y "Sin conexión", `Spinner` y "Enviando…" o `CloudUpload` con un `Badge variant="secondary"` "3 pendientes". Con conexión y sin pendientes no se muestra. El breadcrumb se trunca antes que el indicador.
 - **Lista de cambios pendientes** (`lista-pendientes.jsx`): `Sheet` desde la derecha, `sm:max-w-md`. Cada cambio es una fila `rounded-lg border p-3` con ícono, título, hora relativa en `text-xs text-muted-foreground` y un `Badge` de estado (`secondary` para pendiente y enviando, `outline` para "No se pudo enviar" y "En espera"). El motivo de un rechazo va debajo en `text-sm text-destructive`. "Corregir" es `outline` y "Descartar" es `ghost` con `AlertDialog` destructivo.
